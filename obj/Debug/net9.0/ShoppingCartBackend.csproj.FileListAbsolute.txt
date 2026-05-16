@@ -1,0 +1,73 @@
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\appsettings.Development.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\appsettings.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.staticwebassets.endpoints.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.exe
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.deps.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.runtimeconfig.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.pdb
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\Dapper.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\Npgsql.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.csproj.AssemblyReference.cache
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.AssemblyInfoInputs.cache
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.AssemblyInfo.cs
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.csproj.CoreCompileInputs.cache
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.MvcApplicationPartsAssemblyInfo.cs
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.MvcApplicationPartsAssemblyInfo.cache
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\scopedcss\bundle\ShoppingCartBackend.styles.css
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.build.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.development.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\Shopping.F72B145C.Up2Date
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\refint\ShoppingCartBackend.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.pdb
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.genruntimeconfig.cache
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\ref\ShoppingCartBackend.dll
+C:\Source\Carrito_de_compras\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\appsettings.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.staticwebassets.endpoints.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.exe
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.deps.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.runtimeconfig.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.dll
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\ShoppingCartBackend.pdb
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\Dapper.dll
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\bin\Debug\net9.0\Npgsql.dll
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.csproj.AssemblyReference.cache
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.AssemblyInfoInputs.cache
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.AssemblyInfo.cs
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.csproj.CoreCompileInputs.cache
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\scopedcss\bundle\ShoppingCartBackend.styles.css
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\Shopping.F72B145C.Up2Date
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.dll
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\refint\ShoppingCartBackend.dll
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.pdb
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ShoppingCartBackend.genruntimeconfig.cache
+C:\Users\fredt\Downloads\ShoppingCartBackend (1)\ShoppingCartBackend\obj\Debug\net9.0\ref\ShoppingCartBackend.dll
